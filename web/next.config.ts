@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/portfolio",
+        destination: "/Samuel%20Grunebaum%20Portfolio.pdf",
+        permanent: false,
+      },
+      {
         source: "/37gge",
         destination: "https://37gge.samzgrunebaum.org",
         permanent: false,
